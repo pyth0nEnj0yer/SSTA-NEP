@@ -11,6 +11,7 @@ reactor_design/Tutorials/*.h5
 reactor_design/Tutorials/*.out
 thruster_design/tutorials
 reactor_design/Working_files/Core_geometry/Geo_tester/Code/**/*.xml
+reactor_design/Working_files/Core_geometry/Geo_tester/**/*.jou
 reactor_design/Working_files/Core_geometry/Geo_tester/Code/**/*.png
 reactor_design/Working_files/Core_geometry/Geo_tester/Code/**/*.h5
 reactor_design/Working_files/Core_geometry/Geo_tester/Code/**/*.out
